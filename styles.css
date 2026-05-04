@@ -1,0 +1,75 @@
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 100px;
+  background-color: #7c93c1;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #383232;
+  font-size: large;
+  line-height: 0rem;
+}
+
+img {
+  border-radius: 50px
+}
+
+h2 {
+  color: #154681
+}
+
+ul {
+  color: #154681
+}
+.logo {
+  filter: invert(19%) sepia(83%) saturate(3500%) hue-rotate(200deg) brightness(90%) contrast(90%);
+}
+
+button {
+  background: #ce79bf; color: #111; border-color: #ce79bf; .btn:hover { background: #d1d5db; }
+}
+
+div {
+  background: #ced5dd;
+  border: 2px solid #ce79bf;
+  border-radius: 30px;
+  padding: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1)
+}
+
+.container {
+  width: 1000px;   /* Définit la largeur */
+  margin: 0 auto; /* Définit automatiquement les marges à gauche/droite */
+}
+
+.card {
+  width: 1000px;   /* Définit la largeur */
+  margin: 0 auto; /* Définit automatiquement les marges à gauche/droite */
+}
+
+.list-inline {
+  display: inline-block;
+  padding: 1000px 20px;
+}
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
